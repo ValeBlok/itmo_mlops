@@ -12,7 +12,7 @@ permissions:
 env:
   HELM_DRIVER: configmap
   HELM_VERSION: v3.19.0
-  KUBE_NAMESPACE: mlops-students
+  KUBE_NAMESPACE: itmo-student-05
   STAGING_RELEASE: blokhina-search-staging
   PROD_RELEASE: blokhina-search-prod
   IMAGE_REPOSITORY: docker.io/${{ vars.DOCKERHUB_USERNAME }}/runbook-search-api
