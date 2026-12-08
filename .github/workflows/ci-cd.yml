@@ -206,6 +206,7 @@ jobs:
     name: production (manual approval, same digest)
     needs: [build, deploy-staging]
     runs-on: ubuntu-latest
+    # Manual approval
     environment:
       name: production
     concurrency:
