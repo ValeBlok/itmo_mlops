@@ -13,7 +13,7 @@ permissions:
 env:
   HELM_DRIVER: configmap
   HELM_VERSION: v3.19.0
-  KUBE_NAMESPACE: mlops-students
+  KUBE_NAMESPACE: itmo-student-05
   PROD_RELEASE: blokhina-search-prod
 
 jobs:
