@@ -88,8 +88,6 @@ jobs:
     needs: test-quality
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    environment:
-      name: production
     outputs:
       digest: ${{ steps.resolve.outputs.digest }}
       tag: ${{ steps.vars.outputs.tag }}
