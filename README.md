@@ -189,3 +189,7 @@ tests -> build index -> quality gate -> negative quality control
 helm uninstall team07-search-staging -n mlops-students
 helm uninstall team07-search-prod -n mlops-students
 ```
+
+### Почему readiness недостаточно для контроля качества ML-сервиса
+
+Readiness позволяет пустить трафик в под, так как он получает ответ от него, однако ответ может быть и непраивльным. ML-сервис может отдать rankingMode=reverse, что для readiness пробы будет ответом 200. Для этого нужны дополнительные проверки, например semantic smoke.
